@@ -1,0 +1,413 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    background: #E7E3CC;
+
+    font-family: "Times New Roman", serif;
+
+}
+
+
+
+/* ===============================
+   HEADER
+================================ */
+
+
+header {
+
+    width: 90%;
+
+    margin: 15px auto 30px;
+
+    background: #1B4D2E;
+
+    padding: 25px;
+
+    border-radius: 50px;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+
+
+header h1 {
+
+    font-size: 32px;
+
+}
+
+
+
+
+
+/* ===============================
+   RECEIPT CONTAINER
+================================ */
+
+
+.main-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+
+.receipt-content {
+
+
+    width: 430px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+
+
+}
+
+
+
+
+
+
+/* ===============================
+   RECEIPT DESIGN
+================================ */
+
+
+
+#receipt h2 {
+
+
+    text-align: center;
+
+    font-size: 30px;
+
+    color: #1B4D2E;
+
+    margin-bottom: 10px;
+
+
+}
+
+
+
+
+
+.center {
+
+
+    text-align: center;
+
+
+}
+
+
+
+
+#receipt h3 {
+
+
+    text-align: center;
+
+    margin: 15px 0;
+
+    font-size: 22px;
+
+
+}
+
+
+
+
+
+#receipt p {
+
+
+    margin: 8px 0;
+
+    font-size: 17px;
+
+
+}
+
+
+
+
+
+
+hr {
+
+
+    border: none;
+
+    border-top: 2px dashed #aaa;
+
+    margin: 15px 0;
+
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   TABLE
+================================ */
+
+
+
+table {
+
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 15px;
+
+
+}
+
+
+
+
+
+th {
+
+
+    background: #E8DFDF;
+
+    padding: 12px;
+
+    font-size: 17px;
+
+
+}
+
+
+
+
+
+td {
+
+
+    padding: 10px 5px;
+
+    border-bottom: 1px solid #ddd;
+
+    font-size: 16px;
+
+
+}
+
+
+
+
+
+
+tr:last-child td {
+
+
+    border-bottom: none;
+
+
+}
+
+
+
+
+
+
+/* ===============================
+   BUTTONS
+================================ */
+
+
+
+.print-btn {
+
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+
+    background: #B5952E;
+
+    color: white;
+
+
+    border: none;
+
+    border-radius: 8px;
+
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+
+    cursor: pointer;
+
+
+}
+
+
+
+
+.print-btn:hover {
+
+
+    background: #C7A83A;
+
+
+}
+
+
+
+
+
+.new-btn {
+
+
+    width: 100%;
+
+
+    margin-top: 10px;
+
+
+    padding: 15px;
+
+
+    background: #1B4D2E;
+
+
+    color: white;
+
+
+    border: none;
+
+
+    border-radius: 8px;
+
+
+    font-size: 18px;
+
+
+    font-weight: bold;
+
+
+    cursor: pointer;
+
+
+}
+
+
+
+
+
+.new-btn:hover {
+
+
+    background: #163F26;
+
+
+}
+
+
+
+
+
+
+/* ===============================
+   PRINT SETTINGS
+================================ */
+
+
+@media print {
+
+
+    body {
+
+
+        background: white;
+
+
+    }
+
+
+
+    header,
+
+    .print-btn,
+
+    .new-btn {
+
+
+        display: none;
+
+
+    }
+
+
+
+
+    .main-container {
+
+
+        margin: 0;
+
+        display: block;
+
+
+    }
+
+
+
+
+
+    .receipt-content {
+
+
+        width: 100%;
+
+        box-shadow: none;
+
+        border-radius: 0;
+
+
+    }
+
+
+
+}
